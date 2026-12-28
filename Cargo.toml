@@ -17,8 +17,8 @@ scene_conformance = ["dep:anomalous-desktop-scene"]
 transport = ["dep:anomalous-desktop-transport"]
 
 [dependencies]
-anomalous-desktop-scene = { path = "../anomalous-desktop-scene", optional = true }
-anomalous-desktop-transport = { path = "../anomalous-desktop-transport", optional = true }
+anomalous-desktop-scene = { path = "../desktop-scene", optional = true }
+anomalous-desktop-transport = { path = "../desktop-transport", optional = true }
 
 [dev-dependencies]
-anomalous-desktop-scene = { path = "../anomalous-desktop-scene" }
+anomalous-desktop-scene = { path = "../desktop-scene" }
